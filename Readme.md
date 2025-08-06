@@ -1,56 +1,84 @@
-# Coding Assessment L-2 Code Submission Process with Boilerplate
+# 🛒 Buy 3 and Save 30% – Shopping Cart Bundle
 
-Welcome to the coding assessment l2. We are excited to see your skills in action. Please follow the instructions below to submit your solution.
-
-## Getting Started
-
-1. **Clone or Download:**
-   - If using Git, clone the repository using the following command:
-     ```
-     git clone https://github.com/mmdmrishabh/Coding-assessment-l2-Boilerplate-code.git
-     ```
-   - Alternatively, download the code as a ZIP file and extract it.
-
-2. **Navigate to Project Directory:**
-
-3. **Explore the Structure:**
-Take a moment to review the project structure:
-
-        project-root/
-        |-- index.html
-        |-- style.css
-        |-- script.js
-        |-- README.md
-- `index.html`: Main HTML file for your project.
-- `style.css`: CSS file for styling.
-- `script.js`: JavaScript file for scripting logic.
-- `README.md`: Documentation for your project.
-  
-> **Important:** Avoid using additional files or a single file for your code. Feel free to organize asset files by creating a separate folder.
-
-## Development and Testing
-
-4. **Start Working:**
-- Read all requirements that are shared with design files.
-- Open `index.html` in your browser to view the initial state of the project, And start coding.
-- Modify the `style.css` and `script.js` files to implement your solution.
-5. **Testing:**
-- Test your code to ensure it produces the expected output.
-- Ensure that the console (Developer Tools) does not display any errors.
-
+This project is a **responsive shopping cart application** that allows users to create a bundle of products. When a user adds **3 or more products**, they automatically receive a **30% discount**. The UI dynamically shows **added items, remaining skeleton placeholders, progress bar**, and a **summary section with discount and subtotal calculation**.
 
 ---
-## Updated Submission Guidelines
 
-1. Fill out the form provided at [this link](https://forms.gle/Ubnfd2LGGHgwGorp6).
-2. Provide the GitHub repository link of your project in the designated field.
-3. Share the hosted link of your project in the appropriate field.
+## 🚀 Features
 
+- Add or remove products from the bundle  
+- Dynamic skeleton placeholders (always shows 3 slots)  
+- Quantity increment/decrement for each bundled item  
+- Auto discount calculation (**30%** off for 3+ items)  
+- Progress bar showing selection progress  
+- "Add to Cart" button becomes active only after selecting 3 items  
+- Responsive design for mobile screens  
 
-## Important Notes
+---
 
-- Do not use any third-party libraries or frameworks.
-- Ensure that your project works as intended and is free from errors.
-- Make sure to include clear instructions on how to run your project (if necessary).
+## 🖼️ UI Preview
 
-Good luck! We look forward to reviewing your submission.
+### 🛍️ Products List
+- Displays all available products with images, names, and prices  
+- "Add to Bundle" button with toggle state  
+
+### 📦 Bundle Section
+- Shows up to **3 products** with:
+  - Quantity controls (`+`, `−`)  
+  - Remove item option (trash icon)  
+- Skeleton placeholders for unfilled slots  
+
+### 💰 Summary
+- Displays:
+  - Discount amount  
+  - Subtotal (after discount)  
+- Progress bar indicating bundle completion  
+- "Add to Cart" button that activates after 3 items  
+
+---
+
+## 🛠️ Tech Stack
+
+- **HTML5** – Structure  
+- **CSS3** – Styling (responsive layout, skeleton loaders)  
+- **JavaScript (ES6)** – Dynamic bundle management and discount calculation  
+- **Font Awesome** – Icons for buttons and controls  
+
+---
+
+## 📂 Project Structure
+/assets
+├── photo1.jpg
+├── photo2.jpg
+├── photo3.jpg
+├── photo4.jpg
+├── photo5.jpg
+├── photo6.jpg
+├── photo7.jpg
+└── icons/
+├── Check.svg
+├── CaretRight.svg
+└── Plus.svg
+index.html
+style.css
+script.js
+README.md
+
+### Key JavaScript Logic
+- **Bundle management:**
+  - Adds/removes items from a dynamic array
+  - Prevents duplicates
+
+- **Skeleton slots:**
+  - Always displays 3 slots
+  - Empty slots automatically show skeletons
+
+- **Discount calculation:**
+  - 30% off subtotal if bundle.length >= 3
+
+- **Button state:**
+  - Disabled until 3 items selected
+  - Changes text to "Added to Cart" when clicked
+
+  ### Preview
+  Check out the preview here: [Preview](https://marmeto-coding-assignment.netlify.app/)
