@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Shopping Cart</title>
+</head>
+
+<body>
+    <!-- Your code goes here -->
+    <div class="container">
+        <h1>Buy 3 and Save 30%</h1>
+        <div class="shop">
+            <div class="products">
+                <div class="product">
+                    <img src="assets/photo1.jpg" alt="Tie-Dye Lounge Set" />
+                    <h3 class="name">Tie-Dye Lounge Set</h3>
+                    <p class="price">$150.00</p>
+                    <button class="add-btn">
+                        <span>Add to Bundle</span>
+                    </button>
+                </div>
+                <div class="product">
+                    <img src="assets/photo2.jpg" alt="Sunburst Tracksuit" />
+                    <h3 class="name">Sunburst Tracksuit</h3>
+                    <p class="price">$150.00</p>
+                    <button class="add-btn">
+                        <span>Add to Bundle</span>
+                    </button>
+                </div>
+                <div class="product">
+                    <img src="assets/photo3.jpg" alt="Retro Red Streetwear" />
+                    <h3 class="name">Retro Red Streetwear</h3>
+                    <p class="price">$150.00</p>
+                    <button class="add-btn">
+                        <span>Add to Bundle</span>
+                    </button>
+                </div>
+                <div class="product">
+                    <img src="assets/photo4.jpg" alt="Urban Sportwear Combo" />
+                    <h3 class="name">Urban Sportwear Combo</h3>
+                    <p class="price">$150.00</p>
+                    <button class="add-btn">
+                        <span>Add to Bundle</span>
+                    </button>
+                </div>
+                <div class="product">
+                    <img src="assets/photo6.jpg" alt="Oversized Knit & Coat" />
+                    <h3 class="name">Oversized Knit & Coat</h3>
+                    <p class="price">$150.00</p>
+                    <button class="add-btn">
+                        <span>Add to Bundle</span>
+                    </button>
+                </div>
+                <div class="product">
+                    <img src="assets/photo7.jpg" alt="Chic Monochrome Blazer" />
+                    <h3 class="name">Chic Monochrome Blazer</h3>
+                    <p class="price">$150.00</p>
+                    <button class="add-btn">
+                        <span>Add to Bundle</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="bundle">
+                <h3 class="py-1">Create a Bundle</h3>
+                <p>Add at <b>least 3</b> products and <b>Save 30%</b>.</p>
+                <div class="progress-container">
+                    <div class="progress-bar"></div>
+                </div>
+                <div class="bundle-items">
+                    <!-- Skeleton placeholders -->
+                    <div class="skeleton">
+                        <div class="skeleton-image"></div>
+                        <div class="skeleton-text"></div>
+                    </div>
+                    <div class="skeleton">
+                        <div class="skeleton-image"></div>
+                        <div class="skeleton-text"></div>
+                    </div>
+                    <div class="skeleton">
+                        <div class="skeleton-image"></div>
+                        <div class="skeleton-text"></div>
+                    </div>
+                </div>
+                <div class="summary">
+                    <div
+                        style="width: 100%;display: flex;justify-content: space-between;padding: 8px 0px;border-top: 2px solid #EBEBEB;">
+                        <span>Discount: </span>
+                        <span id="discount">- $0.00</span>
+                    </div>
+                    <div
+                        style="width: 100%;display: flex;justify-content: space-between;border-top: 2px solid #EBEBEB; padding: 8px 0;">
+                        <span style="font-weight: bolder;color: #111111;">Subtotal: </span>
+                        <span id="subtotal" style="font-weight: bolder;">$0.00</span>
+                    </div>
+                    <button id="add-to-cart" disabled>Add 3 Items to Proceed <img src="assets/icons/CaretRight.svg"
+                            alt="right-icon"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
